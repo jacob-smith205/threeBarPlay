@@ -1,0 +1,6 @@
+event_id,trade_id,event_type,order_role,exec_id,commission,event_timestamp
+demo-commission-a1,demo-trade-a,COMMISSION_REPORT,ENTRY,demo-a1,0.60,2020-01-13T09:48:11-05:00
+demo-commission-a2,demo-trade-a,COMMISSION_REPORT,ENTRY,demo-a2,0.60,2020-01-13T09:48:11-05:00
+demo-commission-a3,demo-trade-a,COMMISSION_REPORT,TARGET_1_5R,demo-a3,1.20,2020-01-13T10:00:01-05:00
+demo-commission-b1,demo-trade-b,COMMISSION_REPORT,ENTRY,demo-b1,1.20,2020-01-13T10:08:16-05:00
+demo-commission-b2,demo-trade-b,COMMISSION_REPORT,UNPROTECTED_ENTRY_EXIT,demo-b2,1.20,2020-01-13T10:08:22-05:00

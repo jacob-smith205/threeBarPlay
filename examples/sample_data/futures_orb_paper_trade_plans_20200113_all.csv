@@ -1,0 +1,3 @@
+paper_plan_id,signal_id,symbol,direction,orb_window_minutes,local_symbol,contract_month,trade_allowed,official_execution_comparable,selected_stop_model,chronological_rank,signal_time_et,signal_confirmed_time,simulation_initial_risk,final_total_pnl_simulated,final_trade_status,final_trade_close_time_et,management_bar_size,strategy_version
+demo-plan-a,demo-signal-a,MES,LONG,15,MESH0,202003,True,True,1.5_ATR,1,2020-01-13T09:46:00-05:00,2020-01-13T09:48:00-05:00,30.00,45.00,CLOSED,2020-01-13T10:00:00-05:00,2 mins,SYNTHETIC_DEMO
+demo-plan-b,demo-signal-b,M2K,SHORT,15,M2KH0,202003,True,True,1.5_ATR,2,2020-01-13T10:06:00-05:00,2020-01-13T10:08:00-05:00,30.00,-30.00,CLOSED,2020-01-13T10:22:00-05:00,2 mins,SYNTHETIC_DEMO
